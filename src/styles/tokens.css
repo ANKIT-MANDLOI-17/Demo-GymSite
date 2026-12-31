@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Halden Athletic Club — Design System Tokens
+   Architectural Daylight Concrete + Foundry Blue-Iron + Olympic Cobalt
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-concrete: #e9ecea;
+  --surface-chalk: #f6f8f7;
+  --surface-stone: #d6dcd8;
+
+  --bg-iron: #0e1720;
+  --surface-iron: #15212e;
+  --surface-iron-hover: #1c2c3c;
+
+  --accent-cobalt: #1344c6;
+  --accent-cobalt-deep: #0d3299;
+  --accent-cobalt-soft: rgba(19, 68, 198, 0.12);
+  --accent-cobalt-light: #93b4ff;
+
+  /* Ink & Contrast (all verified >= 4.5:1 on paired surfaces) */
+  --ink: #0f171e;
+  --ink-secondary: #3c4852;
+  --ink-muted: #4b5863;
+
+  --ink-on-dark: #f4f7f9;
+  --ink-secondary-on-dark: #c5d1dc;
+  --ink-muted-on-dark: #9fb0c0;
+
+  --ink-on-cobalt: #f7f9fc;
+  --ink-muted-on-cobalt: #d9e5ff;
+
+  /* Borders & Hairlines */
+  --rule-light: rgba(15, 23, 30, 0.14);
+  --rule-light-strong: rgba(15, 23, 30, 0.28);
+  --rule-dark: rgba(244, 247, 249, 0.16);
+  --rule-dark-strong: rgba(244, 247, 249, 0.34);
+  --rule-cobalt: rgba(247, 249, 252, 0.28);
+
+  /* Status Colors */
+  --color-error-dark: #ff8a80;
+  --color-error-bg-dark: rgba(255, 138, 128, 0.12);
+  --color-success-dark: #7ce8b4;
+  --color-success-bg-dark: rgba(124, 232, 180, 0.12);
+
+  /* Typography */
+  --font-display: 'Big Shoulders Display', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Familjen Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.14vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.16vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.06rem + 0.3vw, 1.25rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);
+  --text-2xl: clamp(2.1rem, 1.6rem + 2.1vw, 3.25rem);
+  --text-3xl: clamp(2.85rem, 2.05rem + 3.4vw, 4.75rem);
+  --text-hero: clamp(3.6rem, 2.4rem + 5.2vw, 6.2rem);
+
+  /* Spacing Rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+  --space-section: clamp(4.5rem, 8.5vw, 8.5rem);
+
+  /* Layout */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --nav-height: 76px;
+
+  /* Architectural Geometry (crisp, intentional, zero puffy cards) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion Tokens */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+  --dur-slow: 520ms;
+
+  /* Elevation */
+  --shadow-focus-light: 0 0 0 3px rgba(19, 68, 198, 0.32);
+  --shadow-drawer: -24px 0 64px rgba(5, 10, 16, 0.45);
+}
